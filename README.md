@@ -5,7 +5,7 @@ A small, dependency-free PHP 8.1+ REST API that demonstrates JSON endpoints, inp
 ## Requirements
 
 - PHP 8.1+
-- PHP extensions: `pdo_sqlite`
+- PHP extensions: `pdo_sqlite`, `mbstring`
 
 ## Run locally
 
